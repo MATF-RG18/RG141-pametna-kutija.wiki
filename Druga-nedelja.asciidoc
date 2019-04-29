@@ -1,0 +1,11 @@
+2. nedelja
+
+-Napisana matrica koja sadrzi mapu, tj. poligon igre. 
+-Napisan deo on_keyboard funkcije (Obradjeno kretanje pomocu tastature i azurirani parametri i matrica).
+-Izmenjene boje objekata.
+-Postavljen tajmer za realizovanje odgovarajuce animacije
+
+Plan za sledecu nedelju:
+-Dovrsiti on_keyboard callback f-ju
+-Dodati jos objekata
+-Nova matrica
