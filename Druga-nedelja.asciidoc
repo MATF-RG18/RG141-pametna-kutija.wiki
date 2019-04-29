@@ -1,5 +1,3 @@
-2. nedelja
-
 -Napisana matrica koja sadrzi mapu, tj. poligon igre. 
 -Napisan deo on_keyboard funkcije (Obradjeno kretanje pomocu tastature i azurirani parametri i matrica).
 -Izmenjene boje objekata.
