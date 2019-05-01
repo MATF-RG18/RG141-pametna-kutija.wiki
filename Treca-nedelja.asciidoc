@@ -1,1 +1,1 @@
-Dodati novi nivou i neki objekti (koji repreyentuju vrata i kljuc). Manje izmene, u skladu sa novim objektima, u on_keyboard i readMatrix f-ji . 
+Dodati novi nivou i neki objekti (koji repreyentuju vrata i kljuc). Manje izmene, u skladu sa novim objektima, u on_keyboard i readMatrix f-ji. Drvece napravljeno pomocu clipping ravni.
