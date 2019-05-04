@@ -1,0 +1,1 @@
+Dodati novi nivou i neki objekti (koji reprezentuju vrata i kljuc). Manje izmene, u skladu sa novim objektima, u on_keyboard i readMatrix f-ji. Drvece napravljeno pomocu clipping ravni. Sredjeno curenje memorije i uvedene pomocne fje za obradu gresaka, alokaciju i oslobadjanje.
