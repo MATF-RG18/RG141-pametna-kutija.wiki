@@ -5,4 +5,4 @@
 4. Promenjene boje.
 5. Male izmene nad tajmerom.
 
-**Plan za dalje:** jos 1 objekat
+**Plan za dalje:** jos 1 objekat - borovi
