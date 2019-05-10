@@ -1,4 +1,5 @@
 **Odradjeno:**
+
 1. Dodati novi nivoi i neki objekti (koji reprezentuju vrata i kljuc). 
 2. Manje izmene, u skladu sa novim objektima, u on_keyboard i readMatrix f-ji. 
 3. Drvece napravljeno pomocu clipping ravni.
