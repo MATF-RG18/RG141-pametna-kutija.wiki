@@ -1,8 +1,11 @@
--Napisana matrica koja sadrzi mapu, tj. poligon igre. Napisan deo on_keyboard funkcije (Obradjeno kretanje pomocu tastature i azurirani parametri i matrica).
-Izmenjene boje objekata.
-Postavljen tajmer za realizovanje odgovarajuce animacije
+**Odradjeno:**
 
-Plan za sledecu nedelju:
+1. Napisana matrica koja sadrzi mapu, tj. poligon igre. 
+2. Napisan deo on_keyboard funkcije (Obradjeno kretanje pomocu tastature i azurirani parametri i matrica).
+3. Izmenjene boje objekata.
+4. Postavljen tajmer za realizovanje odgovarajuce animacije
+
+**Plan za dalje:**
 Dovrsiti on_keyboard callback f-ju.
 Dodati jos objekata.
 Nova matrica.
