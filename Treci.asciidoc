@@ -1,5 +1,9 @@
-Dodati novi nivou i neki objekti (koji reprezentuju vrata i kljuc). Manje izmene, u skladu sa novim objektima, u on_keyboard i readMatrix f-ji. Drvece napravljeno pomocu clipping ravni. Sredjeno curenje memorije i uvedene pomocne fje za obradu gresaka, alokaciju i oslobadjanje.
+**Odradjeno:**
+1. Dodati novi nivoi i neki objekti (koji reprezentuju vrata i kljuc). 
+2. Manje izmene, u skladu sa novim objektima, u on_keyboard i readMatrix f-ji. 
+3. Drvece napravljeno pomocu clipping ravni.
+4. Sredjeno curenje memorije i uvedene pomocne f-je za obradu gresaka, alokaciju i oslobadjanje.
 
-Plan za dalje:
-Premestiti u fju osvetljenje i materijale
+**Plan za dalje:**
+Premestiti u f-ju osvetljenje i materijale
 Izmeniti neke objekte
